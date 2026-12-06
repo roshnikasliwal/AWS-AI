@@ -1,11 +1,15 @@
 # AWS AI News
 
-An independent MkDocs publication covering AWS artificial intelligence and machine learning service announcements. The first article summarizes the major AI launches from AWS re:Invent 2026 and links to the official AWS sources.
+An independent MkDocs publication covering AWS artificial intelligence and machine learning service announcements and architecture. The site starts with AWS re:Invent 2026 news and practical reference designs for production agents, governed enterprise data, and zero-trust tool access.
 
 ## What is included
 
 - Material for MkDocs blog with search, archives, categories, tags, light mode, and dark mode
-- First post: `docs/posts/2026-12-02-reinvent-2026-ai-news.md`
+- AWS re:Invent 2026 AI announcement roundup
+- Production agent platform architecture using Amazon Bedrock AgentCore
+- Governed enterprise data agent architecture using AWS Context
+- Zero-trust agent tool architecture using AgentCore Gateway, AWS WAF, and AWS IAM
+- Original Mermaid architecture diagrams
 - Independent-publication and trademark disclaimers
 - Strict build validation
 - GitHub Actions workflow for GitHub Pages
