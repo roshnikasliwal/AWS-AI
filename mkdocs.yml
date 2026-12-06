@@ -1,0 +1,73 @@
+site_name: AWS AI News
+site_description: Independent summaries and practical analysis of AWS AI service announcements.
+site_url: https://roshnikasliwal.github.io/AWS-AI/
+repo_url: https://github.com/roshnikasliwal/AWS-AI
+repo_name: roshnikasliwal/AWS-AI
+copyright: Independent publication. Not affiliated with or endorsed by Amazon Web Services.
+
+strict: true
+
+theme:
+  name: material
+  language: en
+  custom_dir: overrides
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.indexes
+    - navigation.top
+    - search.highlight
+    - search.share
+    - content.code.copy
+
+plugins:
+  - search
+  - blog:
+      blog_dir: .
+      blog_toc: true
+      archive: true
+      categories: true
+      pagination_per_page: 6
+      post_url_format: "{date}/{slug}"
+  - tags
+
+nav:
+  - News:
+      - index.md
+  - About: about.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/roshnikasliwal/AWS-AI
+      name: AWS AI News on GitHub

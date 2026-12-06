@@ -1,2 +1,68 @@
-# AWS-AI
-AWS-AI
+# AWS AI News
+
+An independent MkDocs publication covering AWS artificial intelligence and machine learning service announcements. The first article summarizes the major AI launches from AWS re:Invent 2026 and links to the official AWS sources.
+
+## What is included
+
+- Material for MkDocs blog with search, archives, categories, tags, light mode, and dark mode
+- First post: `docs/posts/2026-12-02-reinvent-2026-ai-news.md`
+- Independent-publication and trademark disclaimers
+- Strict build validation
+- GitHub Actions workflow for GitHub Pages
+
+## Run locally
+
+Python 3.11 or newer is required.
+
+```bash
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install --requirement requirements.txt
+mkdocs serve
+```
+
+Open `http://127.0.0.1:8000/AWS-AI/`.
+
+## Validate a production build
+
+```bash
+mkdocs build --strict
+```
+
+The generated site is written to `site/`, which is excluded from version control.
+
+## Publish with GitHub Pages
+
+The workflow in `.github/workflows/pages.yml` builds and deploys the site whenever a change reaches `main`. Before the first deployment, set the repository's Pages source to **GitHub Actions** under **Settings → Pages**.
+
+The configured site URL is:
+
+`https://roshnikasliwal.github.io/AWS-AI/`
+
+## Add a post
+
+Create a Markdown file under `docs/posts/` with front matter like this:
+
+```yaml
+---
+date: 2026-12-02
+categories:
+  - AWS re:Invent
+tags:
+  - Amazon Bedrock
+---
+
+# Post title
+
+A short introduction shown on the post page.
+
+<!-- more -->
+
+The rest of the article.
+```
+
+Use official sources, state whether features are generally available or in preview, and include the date on which the information was checked.
+
+## Disclaimer
+
+This project is not affiliated with, sponsored by, or endorsed by Amazon Web Services. Amazon Web Services, AWS, and AWS service names are trademarks of Amazon.com, Inc. or its affiliates.
