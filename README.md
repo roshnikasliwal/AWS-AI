@@ -15,6 +15,7 @@ An independent MkDocs publication covering AWS artificial intelligence and machi
 - Multi-agent supervisor and specialist orchestration architecture
 - Production RAG architecture with Bedrock Knowledge Bases
 - Real-time voice agent architecture with Amazon Nova 2 Sonic
+- Layered safety architecture with Amazon Bedrock Guardrails
 - Original Mermaid architecture diagrams
 - Independent-publication and trademark disclaimers
 - Strict build validation
