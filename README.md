@@ -1,6 +1,6 @@
 # AWS AI News
 
-An independent MkDocs publication covering AWS artificial intelligence and machine learning service announcements and architecture. The site starts with AWS re:Invent 2026 news and practical reference designs for production agents, governed enterprise data, and zero-trust tool access.
+An independent MkDocs publication covering AWS artificial intelligence and machine learning service announcements and architecture. The site starts with AWS re:Invent 2026 news and practical reference designs for production agents, governed enterprise data, zero-trust tool access, multi-tenant SaaS, disaster recovery, and AgentOps.
 
 ## What is included
 
@@ -9,6 +9,9 @@ An independent MkDocs publication covering AWS artificial intelligence and machi
 - Production agent platform architecture using Amazon Bedrock AgentCore
 - Governed enterprise data agent architecture using AWS Context
 - Zero-trust agent tool architecture using AgentCore Gateway, AWS WAF, and AWS IAM
+- Multi-tenant SaaS agent architecture with pool, silo, and bridge isolation
+- Warm-standby disaster recovery architecture for AgentCore
+- AgentOps architecture for observability, evaluation, and cost control
 - Original Mermaid architecture diagrams
 - Independent-publication and trademark disclaimers
 - Strict build validation
