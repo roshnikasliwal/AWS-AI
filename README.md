@@ -17,6 +17,7 @@ An independent MkDocs publication covering AWS artificial intelligence and machi
 - Real-time voice agent architecture with Amazon Nova 2 Sonic
 - Layered safety architecture with Amazon Bedrock Guardrails
 - Short-term and long-term memory architecture for AI agents
+- Human-in-the-loop approval architecture for agent actions
 - Original Mermaid architecture diagrams
 - Independent-publication and trademark disclaimers
 - Strict build validation
