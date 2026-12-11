@@ -1,6 +1,6 @@
 # AWS AI News
 
-An independent MkDocs publication covering AWS artificial intelligence and machine learning service announcements and architecture. The site starts with AWS re:Invent 2026 news and practical reference designs for production agents, enterprise data, secure tools, SaaS isolation, disaster recovery, AgentOps, multi-agent orchestration, RAG, and real-time voice.
+An independent MkDocs publication covering AWS artificial intelligence and machine learning service announcements and architecture. The site starts with AWS re:Invent 2026 news and practical reference designs for production agents, enterprise data, secure tools, SaaS isolation, disaster recovery, AgentOps, multi-agent orchestration, RAG, real-time voice, and evaluation pipelines.
 
 ## What is included
 
@@ -18,6 +18,7 @@ An independent MkDocs publication covering AWS artificial intelligence and machi
 - Layered safety architecture with Amazon Bedrock Guardrails
 - Short-term and long-term memory architecture for AI agents
 - Human-in-the-loop approval architecture for agent actions
+- Evaluation and regression pipeline architecture for GenAI applications
 - Original Mermaid architecture diagrams
 - Independent-publication and trademark disclaimers
 - Strict build validation
