@@ -1,6 +1,6 @@
 # AWS AI News
 
-An independent MkDocs publication covering AWS artificial intelligence and machine learning service announcements and architecture. The site starts with AWS re:Invent 2026 news and practical reference designs for production agents, enterprise data, secure tools, SaaS isolation, disaster recovery, AgentOps, multi-agent orchestration, RAG, real-time voice, evaluation pipelines, agent identity, prompt release management, and multimodal content pipelines.
+An independent MkDocs publication covering AWS artificial intelligence and machine learning service announcements and architecture. The site starts with AWS re:Invent 2026 news and practical reference designs for production agents, enterprise data, secure tools, SaaS isolation, disaster recovery, AgentOps, multi-agent orchestration, RAG, real-time voice, evaluation pipelines, agent identity, prompt release management, multimodal content pipelines, and shared MCP tool gateways.
 
 ## What is included
 
@@ -22,6 +22,7 @@ An independent MkDocs publication covering AWS artificial intelligence and machi
 - Agent identity and delegated user access architecture
 - Prompt versioning and safe release architecture for GenAI applications
 - Multimodal content pipeline architecture with Amazon Bedrock Data Automation
+- Shared tool gateway architecture for agents with MCP and Amazon Bedrock AgentCore
 - Original Mermaid architecture diagrams
 - Independent-publication and trademark disclaimers
 - Strict build validation
