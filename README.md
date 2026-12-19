@@ -23,6 +23,7 @@ An independent MkDocs publication covering AWS artificial intelligence and machi
 - Prompt versioning and safe release architecture for GenAI applications
 - Multimodal content pipeline architecture with Amazon Bedrock Data Automation
 - Shared tool gateway architecture for agents with MCP and Amazon Bedrock AgentCore
+- Offline GenAI workload architecture with Amazon Bedrock batch inference
 - Original Mermaid architecture diagrams
 - Independent-publication and trademark disclaimers
 - Strict build validation
