@@ -25,6 +25,7 @@ An independent MkDocs publication covering AWS artificial intelligence and machi
 - Shared tool gateway architecture for agents with MCP and Amazon Bedrock AgentCore
 - Offline GenAI workload architecture with Amazon Bedrock batch inference
 - Per-tenant cost attribution with Amazon Bedrock application inference profiles
+- Prompt design for Amazon Bedrock prompt caching
 - Original Mermaid architecture diagrams
 - Independent-publication and trademark disclaimers
 - Strict build validation
