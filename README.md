@@ -26,6 +26,7 @@ An independent MkDocs publication covering AWS artificial intelligence and machi
 - Offline GenAI workload architecture with Amazon Bedrock batch inference
 - Per-tenant cost attribution with Amazon Bedrock application inference profiles
 - Prompt design for Amazon Bedrock prompt caching
+- Streaming responses from Amazon Bedrock with ConverseStream
 - Original Mermaid architecture diagrams
 - Independent-publication and trademark disclaimers
 - Strict build validation
