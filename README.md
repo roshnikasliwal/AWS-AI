@@ -28,6 +28,7 @@ An independent MkDocs publication covering AWS artificial intelligence and machi
 - Prompt design for Amazon Bedrock prompt caching
 - Streaming responses from Amazon Bedrock with ConverseStream
 - Safe adoption of Amazon Bedrock intelligent prompt routing
+- Production-traffic distillation with Amazon Bedrock Model Distillation
 - Original Mermaid architecture diagrams
 - Independent-publication and trademark disclaimers
 - Strict build validation
