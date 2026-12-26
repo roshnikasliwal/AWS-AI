@@ -29,6 +29,7 @@ An independent MkDocs publication covering AWS artificial intelligence and machi
 - Streaming responses from Amazon Bedrock with ConverseStream
 - Safe adoption of Amazon Bedrock intelligent prompt routing
 - Production-traffic distillation with Amazon Bedrock Model Distillation
+- Safe agent releases with AgentCore Runtime versions, endpoints, and platform V2
 - Original Mermaid architecture diagrams
 - Independent-publication and trademark disclaimers
 - Strict build validation
