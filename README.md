@@ -30,6 +30,7 @@ An independent MkDocs publication covering AWS artificial intelligence and machi
 - Safe adoption of Amazon Bedrock intelligent prompt routing
 - Production-traffic distillation with Amazon Bedrock Model Distillation
 - Safe agent releases with AgentCore Runtime versions, endpoints, and platform V2
+- Verifying LLM answers against business rules with Automated Reasoning checks in Bedrock Guardrails
 - Original Mermaid architecture diagrams
 - Independent-publication and trademark disclaimers
 - Strict build validation
