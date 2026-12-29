@@ -32,6 +32,7 @@ An independent MkDocs publication covering AWS artificial intelligence and machi
 - Safe agent releases with AgentCore Runtime versions, endpoints, and platform V2
 - Verifying LLM answers against business rules with Automated Reasoning checks in Bedrock Guardrails
 - Orchestrating prompts, knowledge bases, and agents as versioned workflows with Amazon Bedrock Flows
+- Safe web browsing for agents with Amazon Bedrock AgentCore Browser
 - Original Mermaid architecture diagrams
 - Independent-publication and trademark disclaimers
 - Strict build validation
