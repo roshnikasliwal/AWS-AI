@@ -33,6 +33,7 @@ An independent MkDocs publication covering AWS artificial intelligence and machi
 - Verifying LLM answers against business rules with Automated Reasoning checks in Bedrock Guardrails
 - Orchestrating prompts, knowledge bases, and agents as versioned workflows with Amazon Bedrock Flows
 - Safe web browsing for agents with Amazon Bedrock AgentCore Browser
+- Multi-hop question answering with GraphRAG in Amazon Bedrock Knowledge Bases and Amazon Neptune Analytics
 - Original Mermaid architecture diagrams
 - Independent-publication and trademark disclaimers
 - Strict build validation
