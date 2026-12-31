@@ -34,6 +34,7 @@ An independent MkDocs publication covering AWS artificial intelligence and machi
 - Orchestrating prompts, knowledge bases, and agents as versioned workflows with Amazon Bedrock Flows
 - Safe web browsing for agents with Amazon Bedrock AgentCore Browser
 - Multi-hop question answering with GraphRAG in Amazon Bedrock Knowledge Bases and Amazon Neptune Analytics
+- Scoring models and RAG systems with LLM-as-a-judge in Amazon Bedrock Evaluations
 - Original Mermaid architecture diagrams
 - Independent-publication and trademark disclaimers
 - Strict build validation
