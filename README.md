@@ -35,6 +35,7 @@ An independent MkDocs publication covering AWS artificial intelligence and machi
 - Safe web browsing for agents with Amazon Bedrock AgentCore Browser
 - Multi-hop question answering with GraphRAG in Amazon Bedrock Knowledge Bases and Amazon Neptune Analytics
 - Scoring models and RAG systems with LLM-as-a-judge in Amazon Bedrock Evaluations
+- Deterministic tool authorization for agents with Policy in Amazon Bedrock AgentCore
 - Original Mermaid architecture diagrams
 - Independent-publication and trademark disclaimers
 - Strict build validation
